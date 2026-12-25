@@ -1,0 +1,34 @@
+{
+  "name": "@frexttech/frext-serif",
+  "version": "1.0.0",
+  "description": "Official editorial serif typeface for Frext Technologies, paired with Frext Sans",
+  "main": "css/frext-serif.css",
+  "style": "css/frext-serif.css",
+  "exports": {
+    "./css/frext-serif.css": "./css/frext-serif.css",
+    "./css/frext-serif-variable.css": "./css/frext-serif-variable.css"
+  },
+  "files": [
+    "fonts/",
+    "css/",
+    "OFL.txt",
+    "LICENSE.md",
+    "README.md"
+  ],
+  "keywords": [
+    "font",
+    "typeface",
+    "serif",
+    "frext",
+    "frext-serif",
+    "variable-font",
+    "woff2",
+    "ttf"
+  ],
+  "homepage": "https://www.frexttech.in",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/frexttech/frext-serif.git"
+  },
+  "license": "OFL-1.1"
+}

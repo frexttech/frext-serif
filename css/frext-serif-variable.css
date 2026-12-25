@@ -1,0 +1,29 @@
+@font-face {
+  font-family: 'Frext Serif Variable';
+  src: url('../fonts/variable/FrextSerif-Variable.woff2') format('woff2-variations'),
+       url('../fonts/variable/FrextSerif-Variable.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Frext Serif Variable';
+  src: url('../fonts/variable/FrextSerif-VariableItalic.woff2') format('woff2-variations'),
+       url('../fonts/variable/FrextSerif-VariableItalic.woff2') format('woff2');
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --font-frext-serif-var: 'Frext Serif Variable', 'Frext Serif', Georgia, serif;
+}
+
+.font-frext-serif-var {
+  font-family: var(--font-frext-serif-var);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
